@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "989006889186",
+    "firebase_url": "https://agrisense-iot-d8342-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "agrisense-iot-d8342",
+    "storage_bucket": "agrisense-iot-d8342.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:989006889186:android:8406380e45624a86d95ebb",
+        "android_client_info": {
+          "package_name": "com.example.agrisense_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ4JNywCKAFOLDbVqk0NZ2wdIRToc4Cr8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,33 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Flutter
+.dart_tool/
+build/
+.gradle/
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+android/local.properties
+
+# File besar
+*.apk
+*.aab
+*.zip
+
+# Keamanan
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.pem
+*.key
+key.properties
+*serviceAccount*.json
+*service_account*.json
+*firebase-adminsdk*.json
